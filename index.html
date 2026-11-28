@@ -1422,6 +1422,7 @@
           </svg>
         </a>
         <ul class="nav__links">
+          <li><a href="#guest-services">Guest Services</a></li>
           <li><a href="/private-markets/">Private Markets</a></li>
           <li><a href="#services">How We Work</a></li>
           <li><a href="#about">About</a></li>
@@ -1443,6 +1444,7 @@
   <!-- Mobile Menu -->
   <div class="nav__mobile" id="mobileMenu">
     <button class="nav__mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <a href="#guest-services" onclick="closeMobileMenu()">Guest Services</a>
     <a href="/private-markets/" onclick="closeMobileMenu()">Private Markets</a>
     <a href="#services" onclick="closeMobileMenu()">How We Work</a>
     <a href="#about" onclick="closeMobileMenu()">About</a>
@@ -1480,6 +1482,7 @@
           </a>
           <a href="#services" class="btn btn--outline">How we work</a>
         </div>
+        <p style="margin-top:18px;"><a href="#guest-services" style="color:#C9A96E; letter-spacing:0.08em; text-transform:uppercase; font-size:0.8rem;">Staying in Bansko this winter? Explore winter guest services →</a></p>
         <div class="hero__coverage">
           <span class="hero__coverage-label">Coverage</span>
           <span class="hero__tag">Off-Market Investment</span>
@@ -1520,6 +1523,49 @@
       </div>
     </div>
   </div>
+
+  <!-- ─── GUEST SERVICES (28.11.2026) ───────────────────────────── -->
+  <section class="section section--dark" id="guest-services" style="background:#0a0e14; padding:80px 0;">
+    <div class="container">
+      <div class="services__header" style="text-align:center; margin-bottom:48px;">
+        <span class="label">Guest Services · Winter 2026/27</span>
+        <h2 class="heading-lg" style="margin:16px 0 12px;">Private chefs, ski services<br />&amp; transfers in Bansko</h2>
+        <div class="divider"></div>
+        <p style="color:rgba(248,246,240,0.65); font-size:0.95rem; line-height:1.7; max-width:600px; margin:0 auto;">
+          Staying in a chalet, villa or apartment in Bansko, Razlog or Banya? Tell us your dates and what you need. We arrange it with trusted local partners and confirm availability and price before anything is booked.
+        </p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:24px;">
+        <div style="background:rgba(248,246,240,0.04); border:1px solid rgba(196,160,40,0.18); border-radius:4px; padding:32px 28px;">
+          <h3 style="color:#F8F6F0; font-size:1.15rem; margin:0 0 10px;">Private Chef &amp; Chalet Dining</h3>
+          <p style="color:rgba(248,246,240,0.6); font-size:0.9rem; line-height:1.6; margin:0 0 20px;">A private chef cooks in your chalet or villa: menu agreed in advance, shopping, cooking, service and clean-up. For families and groups in Bansko, Banya and Razlog.</p>
+          <a href="/private-chef-spa" style="color:#C9A96E; font-size:0.85rem;">Details →</a><br />
+          <a href="#contact" class="guest-enquire" data-service="Private Chef / Chalet Dining" style="color:#C9A96E; font-size:0.85rem;">Enquire →</a>
+        </div>
+        <div style="background:rgba(248,246,240,0.04); border:1px solid rgba(196,160,40,0.18); border-radius:4px; padding:32px 28px;">
+          <h3 style="color:#F8F6F0; font-size:1.15rem; margin:0 0 10px;">Ski Pass &amp; Winter Services</h3>
+          <p style="color:rgba(248,246,240,0.6); font-size:0.9rem; line-height:1.6; margin:0 0 20px;">Help with ski passes, ski school and equipment through local partners, plus a warm, ready apartment on arrival.</p>
+          <a href="/ski-services" style="color:#C9A96E; font-size:0.85rem;">Details →</a><br />
+          <a href="#contact" class="guest-enquire" data-service="Ski Pass / Winter Services" style="color:#C9A96E; font-size:0.85rem;">Enquire →</a>
+        </div>
+        <div style="background:rgba(248,246,240,0.04); border:1px solid rgba(196,160,40,0.18); border-radius:4px; padding:32px 28px;">
+          <h3 style="color:#F8F6F0; font-size:1.15rem; margin:0 0 10px;">Sofia Airport Transfers &amp; Chauffeur</h3>
+          <p style="color:rgba(248,246,240,0.6); font-size:0.9rem; line-height:1.6; margin:0 0 20px;">Private transfer from Sofia Airport to Bansko and back, and drivers for day trips, confirmed in advance.</p>
+          <a href="/private-mobility" style="color:#C9A96E; font-size:0.85rem;">Details →</a><br />
+          <a href="#contact" class="guest-enquire" data-service="Airport Transfer / Chauffeur" style="color:#C9A96E; font-size:0.85rem;">Enquire →</a>
+        </div>
+        <div style="background:rgba(248,246,240,0.04); border:1px solid rgba(196,160,40,0.18); border-radius:4px; padding:32px 28px;">
+          <h3 style="color:#F8F6F0; font-size:1.15rem; margin:0 0 10px;">Restaurants &amp; Local Experiences</h3>
+          <p style="color:rgba(248,246,240,0.6); font-size:0.9rem; line-height:1.6; margin:0 0 20px;">Restaurant reservations, private dinners, wine and local experiences in and around Bansko.</p>
+          <a href="/private-dining" style="color:#C9A96E; font-size:0.85rem;">Details →</a><br />
+          <a href="#contact" class="guest-enquire" data-service="Restaurant Reservations" style="color:#C9A96E; font-size:0.85rem;">Enquire →</a>
+        </div>
+      </div>
+      <p style="text-align:center; margin-top:36px;">
+        <a href="https://wa.me/359895762785?text=Hello%20Bansko%20Concierge%2C%20I%20am%20staying%20in%20Bansko%20and%20would%20like%20to%20ask%20about%20your%20guest%20services.%0A%0ARef%3A%20BC-W-guest-en" target="_blank" rel="noopener" class="btn btn--gold">WhatsApp us about your stay</a>
+      </p>
+    </div>
+  </section>
 
   <!-- ─── SELECTED EXPERIENCES ──────────────────────────────────── -->
   <section class="section section--dark" id="experiences" style="display:none; background:#0a0e14; padding: 80px 0;">
@@ -1940,10 +1986,10 @@
       <div class="contact__inner">
         <div>
           <span class="label" style="color:var(--gold)">Get in Touch</span>
-          <h2 class="heading-lg" style="color:var(--navy)">Let's discuss your property,<br />relocation or owner care request.</h2>
+          <h2 class="heading-lg" style="color:var(--navy)">Let's discuss your stay, property,<br />relocation or owner care request.</h2>
           <div class="divider"></div>
           <p style="color: rgba(10,14,39,0.55); font-size:0.95rem; line-height:1.7;">
-            The fastest way to reach us is via WhatsApp. For property, relocation, owner care or local coordination requests, use the enquiry form and we will respond personally.
+            The fastest way to reach us is via WhatsApp. For guest services such as a private chef, ski passes or transfers, and for property, relocation, owner care or local coordination requests, use the enquiry form and we will respond personally.
           </p>
           <div class="contact__info-items">
             <div class="contact__info-item">
@@ -2002,6 +2048,11 @@
               <label for="service">Service needed</label>
               <select id="service" name="service">
                 <option value="">Select a service…</option>
+                <option>Private Chef / Chalet Dining</option>
+                <option>Ski Pass / Winter Services</option>
+                <option>Airport Transfer / Chauffeur</option>
+                <option>Restaurant Reservations</option>
+                <option>Lifestyle &amp; Experiences</option>
                 <option>Property Risk Check Bulgaria</option>
                 <option>Owner Care Bulgaria</option>
                 <option>Relocation Bulgaria Orientation</option>
@@ -2307,5 +2358,17 @@
     })();
   </script>
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <script>
+    /* Guest services: preselect the matching service in the enquiry form (28.11.2026) */
+    (function () {
+      var sel = document.getElementById('service');
+      function pick(v) { if (!sel || !v) return; for (var i = 0; i < sel.options.length; i++) { if (sel.options[i].text === v) { sel.selectedIndex = i; break; } } }
+      document.querySelectorAll('.guest-enquire').forEach(function (a) {
+        a.addEventListener('click', function () { pick(a.getAttribute('data-service')); });
+      });
+      var m = location.search.match(/[?&]service=([^&]+)/);
+      if (m) pick(decodeURIComponent(m[1].replace(/\+/g, ' ')));
+    })();
+  </script>
 </body>
 </html>
