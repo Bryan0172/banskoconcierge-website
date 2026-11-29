@@ -139,7 +139,8 @@ exports.handler = async (event) => {
   // im Redirect. Empfaenger, Turnstile und Spam-Logik bleiben unveraendert.
   const isBg = data.site_lang === 'bg';
   const THANKS = isBg ? '/bg/thank-you/' : THANK_YOU;
-  const FALLBACK = isBg ? NOT_DELIVERED + '?lang=bg' : NOT_DELIVERED;
+  // dot-Abnahme 29.11. Punkt 2: eigene, vollstaendig bulgarische Ausweichseite (fester Pfad).
+  const FALLBACK = isBg ? '/bg/enquiry-not-delivered/' : NOT_DELIVERED;
 
   // Honeypot: if the hidden bot-field is filled, silently accept (spam) without emailing.
   if (data['bot-field']) {
@@ -465,7 +466,7 @@ exports.handler = async (event) => {
   // Hinweis und direkten Kontaktwegen; keine personenbezogenen Daten im Redirect (nur r=send).
   // Die Alarmmail oben bleibt unveraendert, damit kein Lead verloren geht.
   if (!delivered) {
-    return { statusCode: 303, headers: { Location: FALLBACK + (isBg ? '&' : '?') + 'r=send' }, body: '' };
+    return { statusCode: 303, headers: { Location: FALLBACK + '?r=send' }, body: '' };
   }
   return { statusCode: 303, headers: { Location: THANKS }, body: '' };
 };
