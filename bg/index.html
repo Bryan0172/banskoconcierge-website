@@ -1556,6 +1556,7 @@
           <a href="#restaurants" style="border:1px solid rgba(196,160,40,0.45); border-radius:999px; padding:9px 16px; font-size:0.82rem; color:#f8f6f0; text-decoration:none;">Резервации в ресторанти</a>
           <a href="/bg/ski-services/" style="border:1px solid rgba(196,160,40,0.45); border-radius:999px; padding:9px 16px; font-size:0.82rem; color:#f8f6f0; text-decoration:none;">Ски и зимен консиерж в България</a>
           <a href="/bg/outdoor-experiences/" style="border:1px solid rgba(196,160,40,0.45); border-radius:999px; padding:9px 16px; font-size:0.82rem; color:#f8f6f0; text-decoration:none;">Местни преживявания и на открито</a>
+          <a href="#childcare" style="border:1px solid rgba(196,160,40,0.45); border-radius:999px; padding:9px 16px; font-size:0.82rem; color:#f8f6f0; text-decoration:none;">Грижа за деца и детегледачка</a>
         </nav>
         <p style="margin:0;">
           <a href="#lifestyle" class="btn btn--gold">Всички гост услуги</a>
@@ -1731,6 +1732,13 @@
           <p style="color:rgba(248,246,240,0.6); font-size:0.88rem; line-height:1.75; margin:0 0 24px;">Лични препоръки за лов на благороден елен и дива свиня и за риболов на муха в планински реки в Пирин, Рила и Родопите – организирани при запитване чрез местни партньори.</p>
           <a href="/bg/?service=Lifestyle%20%26%20Experiences#contact" class="guest-enquire" data-service="Lifestyle &amp; Experiences" style="font-size:0.75rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(196,160,40,0.4); padding-bottom:2px;">Попитайте за преживявания на открито &rarr;</a>
           <a href="/bg/outdoor-experiences/" style="display:block; margin-top:10px; font-size:0.72rem; font-weight:600; letter-spacing:0.09em; text-transform:uppercase; color:rgba(248,246,240,0.45); text-decoration:none;">Подробности за преживяванията на открито &rarr;</a>
+        </div>
+
+        <div id="childcare" style="background:rgba(248,246,240,0.03); border:1px solid rgba(248,246,240,0.08); border-radius:4px; padding:36px 32px; scroll-margin-top:100px;">
+          <div style="font-size:0.65rem; font-weight:700; letter-spacing:0.15em; text-transform:uppercase; color:rgba(196,160,40,0.75); margin-bottom:16px;">Семейства</div>
+          <h3 style="font-size:1.05rem; font-weight:600; color:#f8f6f0; margin:0 0 14px; line-height:1.4;">Грижа за деца и детегледачка</h3>
+          <p style="color:rgba(248,246,240,0.6); font-size:0.88rem; line-height:1.75; margin:0 0 24px;">Планирате ден на пистата или вечер навън? Изпратете ни запитване за детегледачка в мястото, където сте отседнали в Банско. За други места в България ще проверим какви възможности има. Потвърждаваме всяка резервация отделно според наличността.</p>
+          <a href="/bg/?service=Childcare%20%26%20Babysitting#contact" class="guest-enquire" data-service="Childcare &amp; Babysitting" style="font-size:0.75rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(196,160,40,0.4); padding-bottom:2px;">Запитване за грижа за деца &rarr;</a>
         </div>
 
         <div style="background:rgba(196,160,40,0.06); border:1px solid rgba(196,160,40,0.22); border-radius:4px; padding:36px 32px;">
@@ -2136,6 +2144,7 @@
                 <option value="Airport Transfer / Chauffeur">Летищен трансфер / шофьор</option>
                 <option value="Restaurant Reservations">Резервации в ресторанти</option>
                 <option value="Lifestyle &amp; Experiences">Свободно време и преживявания</option>
+                <option value="Childcare &amp; Babysitting">Грижа за деца и детегледачка</option>
                 <option value="Property Risk Check Bulgaria">Property Risk Check Bulgaria – проверка на имота</option>
                 <option value="Owner Care Bulgaria">Owner Care Bulgaria – грижа за имота</option>
                 <option value="Relocation Bulgaria Orientation">Relocation Bulgaria Orientation – ориентация при преместване</option>
@@ -2154,6 +2163,45 @@
               <div class="form-group">
                 <label for="guests">Брой гости</label>
                 <input type="number" id="guests" name="guests" min="1" max="20" placeholder="2" />
+              </div>
+            </div>
+            <div id="childcare-fields" hidden>
+              <p style="font-size:12px; line-height:1.6; color:rgba(248,246,240,0.55); margin:0 0 14px;">Грижата за деца се организира при запитване и се потвърждава отделно. Моля, на този етап не посочвайте имената на децата или данни за здравето им.</p>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cc_location">Място / настаняване</label>
+                  <input type="text" id="cc_location" name="cc_location" placeholder="напр. Банско, апартамент или шале" disabled />
+                </div>
+                <div class="form-group">
+                  <label for="cc_date">Дата</label>
+                  <input type="date" id="cc_date" name="cc_date" disabled />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cc_time">Часови интервал</label>
+                  <input type="text" id="cc_time" name="cc_time" placeholder="напр. 09:00–15:00" disabled />
+                </div>
+                <div class="form-group">
+                  <label for="cc_children">Брой деца</label>
+                  <input type="number" id="cc_children" name="cc_children" min="1" max="10" placeholder="2" disabled />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cc_ages">Възраст на децата</label>
+                  <input type="text" id="cc_ages" name="cc_ages" placeholder="напр. 3 и 6" disabled />
+                </div>
+                <div class="form-group">
+                  <label for="cc_language">Предпочитан език</label>
+                  <select id="cc_language" name="cc_language" disabled>
+                    <option value="Bulgarian" selected>Български</option>
+                    <option value="English">Английски</option>
+                    <option value="German">Немски</option>
+                    <option value="Russian">Руски</option>
+                    <option value="Other">Друг</option>
+                  </select>
+                </div>
               </div>
             </div>
             <div class="form-group">
@@ -2451,6 +2499,24 @@
       });
       var m = location.search.match(/[?&]service=([^&]+)/);
       if (m) pick(decodeURIComponent(m[1].replace(/\+/g, ' ')));
+    })();
+  </script>
+  <script>
+    /* Kinderbetreuung 29.11.2026 (Andreas ueber dot): eigene Felder nur bei Auswahl "Childcare & Babysitting".
+       Keine Kindernamen, keine Preise. Ausgeblendete Felder bleiben deaktiviert und werden nicht gesendet. */
+    (function () {
+      var sel = document.getElementById('service'), box = document.getElementById('childcare-fields'), row = document.getElementById('arrival-guests-row');
+      if (!sel || !box) return;
+      var REQ = { cc_location: 1, cc_date: 1, cc_children: 1 };
+      function cc() {
+        var on = sel.value === 'Childcare & Babysitting';
+        box.hidden = !on;
+        box.querySelectorAll('input,select').forEach(function (el) { el.disabled = !on; if (REQ[el.id]) el.required = on; });
+        if (on && row) { row.style.display = 'none'; row.querySelectorAll('input').forEach(function (i) { i.value = ''; i.disabled = true; }); }
+      }
+      sel.addEventListener('change', cc);
+      document.querySelectorAll('.guest-enquire').forEach(function (a) { a.addEventListener('click', function () { setTimeout(cc, 0); }); });
+      cc();
     })();
   </script>
 <!-- Mobile menu accessibility (aria, focus, Escape, scroll) -->
