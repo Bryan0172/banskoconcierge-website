@@ -1549,6 +1549,7 @@
           <a href="#restaurants" style="border:1px solid rgba(196,160,40,0.45); border-radius:999px; padding:9px 16px; font-size:0.82rem; color:#f8f6f0; text-decoration:none;">Restaurant Reservations</a>
           <a href="/ski-services" style="border:1px solid rgba(196,160,40,0.45); border-radius:999px; padding:9px 16px; font-size:0.82rem; color:#f8f6f0; text-decoration:none;">Ski &amp; Winter Concierge in Bulgaria</a>
           <a href="/outdoor-experiences-bulgaria" style="border:1px solid rgba(196,160,40,0.45); border-radius:999px; padding:9px 16px; font-size:0.82rem; color:#f8f6f0; text-decoration:none;">Local &amp; Outdoor Experiences</a>
+          <a href="#childcare" style="border:1px solid rgba(196,160,40,0.45); border-radius:999px; padding:9px 16px; font-size:0.82rem; color:#f8f6f0; text-decoration:none;">Childcare &amp; Babysitting</a>
         </nav>
         <p style="margin:0;">
           <a href="#lifestyle" class="btn btn--gold">See all guest services</a>
@@ -1724,6 +1725,13 @@
           <p style="color:rgba(248,246,240,0.6); font-size:0.88rem; line-height:1.75; margin:0 0 24px;">Personal introductions to red stag, wild boar and mountain river fly fishing across the Pirin, Rila and Rhodope Mountains, arranged through local partners on request.</p>
           <a href="/?service=Lifestyle%20%26%20Experiences#contact" class="guest-enquire" data-service="Lifestyle &amp; Experiences" style="font-size:0.75rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(196,160,40,0.4); padding-bottom:2px;">Ask about outdoor experiences &rarr;</a>
           <a href="/outdoor-experiences-bulgaria" style="display:block; margin-top:10px; font-size:0.72rem; font-weight:600; letter-spacing:0.09em; text-transform:uppercase; color:rgba(248,246,240,0.45); text-decoration:none;">Outdoor details &rarr;</a>
+        </div>
+
+        <div id="childcare" style="background:rgba(248,246,240,0.03); border:1px solid rgba(248,246,240,0.08); border-radius:4px; padding:36px 32px; scroll-margin-top:100px;">
+          <div style="font-size:0.65rem; font-weight:700; letter-spacing:0.15em; text-transform:uppercase; color:rgba(196,160,40,0.75); margin-bottom:16px;">Families</div>
+          <h3 style="font-size:1.05rem; font-weight:600; color:#f8f6f0; margin:0 0 14px; line-height:1.4;">Childcare &amp; Babysitting</h3>
+          <p style="color:rgba(248,246,240,0.6); font-size:0.88rem; line-height:1.75; margin:0 0 24px;">Planning a day on the slopes or an evening out? Ask us about private childcare at your accommodation in Bansko. For other locations in Bulgaria, we’ll check what’s available. All bookings are subject to availability and confirmed individually.</p>
+          <a href="/?service=Childcare%20%26%20Babysitting#contact" class="guest-enquire" data-service="Childcare &amp; Babysitting" style="font-size:0.75rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(196,160,40,0.4); padding-bottom:2px;">Enquire about childcare &rarr;</a>
         </div>
 
         <div style="background:rgba(196,160,40,0.06); border:1px solid rgba(196,160,40,0.22); border-radius:4px; padding:36px 32px;">
@@ -2128,6 +2136,7 @@
                 <option>Airport Transfer / Chauffeur</option>
                 <option>Restaurant Reservations</option>
                 <option>Lifestyle &amp; Experiences</option>
+                <option>Childcare &amp; Babysitting</option>
                 <option>Property Risk Check Bulgaria</option>
                 <option>Owner Care Bulgaria</option>
                 <option>Relocation Bulgaria Orientation</option>
@@ -2146,6 +2155,45 @@
               <div class="form-group">
                 <label for="guests">No. of guests</label>
                 <input type="number" id="guests" name="guests" min="1" max="20" placeholder="2" />
+              </div>
+            </div>
+            <div id="childcare-fields" hidden>
+              <p style="font-size:12px; line-height:1.6; color:rgba(248,246,240,0.55); margin:0 0 14px;">Childcare is arranged on request and confirmed individually. Please do not include children’s names or health details at this stage.</p>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cc_location">Location / accommodation</label>
+                  <input type="text" id="cc_location" name="cc_location" placeholder="e.g. Bansko, apartment or chalet" disabled />
+                </div>
+                <div class="form-group">
+                  <label for="cc_date">Date</label>
+                  <input type="date" id="cc_date" name="cc_date" disabled />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cc_time">Time window</label>
+                  <input type="text" id="cc_time" name="cc_time" placeholder="e.g. 09:00–15:00" disabled />
+                </div>
+                <div class="form-group">
+                  <label for="cc_children">Number of children</label>
+                  <input type="number" id="cc_children" name="cc_children" min="1" max="10" placeholder="2" disabled />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cc_ages">Ages of the children</label>
+                  <input type="text" id="cc_ages" name="cc_ages" placeholder="e.g. 3 and 6" disabled />
+                </div>
+                <div class="form-group">
+                  <label for="cc_language">Preferred language</label>
+                  <select id="cc_language" name="cc_language" disabled>
+                    <option value="English" selected>English</option>
+                    <option value="Bulgarian">Bulgarian</option>
+                    <option value="German">German</option>
+                    <option value="Russian">Russian</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
               </div>
             </div>
             <div class="form-group">
@@ -2443,6 +2491,24 @@
       });
       var m = location.search.match(/[?&]service=([^&]+)/);
       if (m) pick(decodeURIComponent(m[1].replace(/\+/g, ' ')));
+    })();
+  </script>
+  <script>
+    /* Childcare 29.11.2026 (Andreas via dot): own fields only when "Childcare & Babysitting" is selected.
+       No children's names, no prices. Hidden fields stay disabled and are not sent. */
+    (function () {
+      var sel = document.getElementById('service'), box = document.getElementById('childcare-fields'), row = document.getElementById('arrival-guests-row');
+      if (!sel || !box) return;
+      var REQ = { cc_location: 1, cc_date: 1, cc_children: 1 };
+      function cc() {
+        var on = sel.value === 'Childcare & Babysitting';
+        box.hidden = !on;
+        box.querySelectorAll('input,select').forEach(function (el) { el.disabled = !on; if (REQ[el.id]) el.required = on; });
+        if (on && row) { row.style.display = 'none'; row.querySelectorAll('input').forEach(function (i) { i.value = ''; i.disabled = true; }); }
+      }
+      sel.addEventListener('change', cc);
+      document.querySelectorAll('.guest-enquire').forEach(function (a) { a.addEventListener('click', function () { setTimeout(cc, 0); }); });
+      cc();
     })();
   </script>
 <!-- Mobile menu accessibility (aria, focus, Escape, scroll) -->
