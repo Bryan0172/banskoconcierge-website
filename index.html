@@ -1204,6 +1204,9 @@
       .container { padding: 0 20px; }
       .contact__form { padding: 32px 24px; }
     }
+    /* Mobilcheck 29.11.: Hero-Container darf als Flex-Element nicht breiter als der Bildschirm werden. */
+    .hero > .container { min-width: 0; width: 100%; }
+    .hero__content, .hero__eyebrow-text { overflow-wrap: break-word; }
   </style>
 
   <!-- ─── SEO: CANONICAL + TWITTER CARDS ─────────────────────────── -->
