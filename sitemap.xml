@@ -7,6 +7,9 @@
     <lastmod>2026-04-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/"/>
   </url>
 
   <url>
@@ -91,6 +94,9 @@
     <lastmod>2026-09-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/ski-services"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/ski-services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/ski-services"/>
   </url>
 
   <url>
@@ -119,6 +125,9 @@
     <lastmod>2026-05-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/investor-support"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/investor-support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/investor-support"/>
   </url>
 
   <url>
@@ -127,6 +136,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/private-markets/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/private-markets/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://banskoconcierge.com/de/private-markets/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/private-markets/"/>
   </url>
@@ -137,6 +147,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/private-markets/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/private-markets/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://banskoconcierge.com/de/private-markets/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/private-markets/"/>
   </url>
@@ -226,6 +237,9 @@
     <lastmod>2026-05-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/private-mobility"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/private-mobility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/private-mobility"/>
   </url>
 
   <url>
@@ -233,6 +247,9 @@
     <lastmod>2026-05-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/private-dining"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/private-dining/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/private-dining"/>
   </url>
 
   <url>
@@ -302,6 +319,9 @@
     <lastmod>2026-05-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/outdoor-experiences-bulgaria"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/outdoor-experiences/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/outdoor-experiences-bulgaria"/>
   </url>
   <url>
     <loc>https://banskoconcierge.com/due-diligence</loc>
@@ -382,4 +402,68 @@
   <url><loc>https://banskoconcierge.com/briefing/ausgabe-1/en/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://banskoconcierge.com/briefing/archiv/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://banskoconcierge.com/briefing/archiv/en/</loc><lastmod>2026-10-22</lastmod></url>
+<url>
+    <loc>https://banskoconcierge.com/bg/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/"/>
+  </url>
+<url>
+    <loc>https://banskoconcierge.com/bg/private-dining/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/private-dining"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/private-dining/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/private-dining"/>
+  </url>
+<url>
+    <loc>https://banskoconcierge.com/bg/ski-services/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/ski-services"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/ski-services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/ski-services"/>
+  </url>
+<url>
+    <loc>https://banskoconcierge.com/bg/private-mobility/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/private-mobility"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/private-mobility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/private-mobility"/>
+  </url>
+<url>
+    <loc>https://banskoconcierge.com/bg/outdoor-experiences/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/outdoor-experiences-bulgaria"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/outdoor-experiences/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/outdoor-experiences-bulgaria"/>
+  </url>
+<url>
+    <loc>https://banskoconcierge.com/bg/investor-support/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/investor-support"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/investor-support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/investor-support"/>
+  </url>
+<url>
+    <loc>https://banskoconcierge.com/bg/private-markets/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/private-markets/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/private-markets/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://banskoconcierge.com/de/private-markets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/private-markets/"/>
+  </url>
 </urlset>
