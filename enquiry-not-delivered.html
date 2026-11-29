@@ -39,13 +39,24 @@
     <div class="card">
       <span class="label">Not delivered</span>
       <h1>Your enquiry did not reach us.</h1>
-      <p>The security check in the form could not be completed, so the message was not passed on. This happens when the page stayed open for a while or the check did not load. Please send it again, or write to us directly on WhatsApp.</p>
+      <p id="nd-security">The security check in the form could not be completed, so the message was not passed on. This happens when the page stayed open for a while or the check did not load. Please send it again, or write to us directly on WhatsApp or by email.</p>
+      <p id="nd-send" hidden>A technical problem stopped your message from being passed on. Please write to us directly on WhatsApp or by email, or try the form again a little later.</p>
       <div class="cta-wrap">
         <a href="https://wa.me/359895762785" class="btn btn--gold">WhatsApp +359 895 762 785</a>
+        <a href="mailto:hello@banskoconcierge.com" class="btn">hello@banskoconcierge.com</a>
         <a href="javascript:history.back()" class="btn">Back to the form</a>
       </div>
-      <p style="margin-top:36px;font-size:0.92rem"><strong>Deutsch:</strong> Ihre Anfrage ist nicht bei uns angekommen. Die Sicherheitsprüfung im Formular konnte nicht abgeschlossen werden. Bitte senden Sie sie erneut oder schreiben Sie uns direkt per WhatsApp.</p>
-      <p style="font-size:0.92rem"><strong>Български:</strong> Запитването Ви не достигна до нас. Проверката за сигурност във формуляра не можа да завърши. Моля, изпратете го отново или ни пишете директно в WhatsApp.</p>
+      <p style="margin-top:36px;font-size:0.92rem"><strong>Deutsch:</strong> Ihre Anfrage ist nicht bei uns angekommen. <span class="nd-de-security">Die Sicherheitsprüfung im Formular konnte nicht abgeschlossen werden.</span><span class="nd-de-send" hidden>Ein technisches Problem hat die Weiterleitung verhindert.</span> Bitte schreiben Sie uns direkt per WhatsApp oder an hello@banskoconcierge.com, oder senden Sie das Formular später erneut.</p>
+      <p style="font-size:0.92rem"><strong>Български:</strong> Запитването Ви не достигна до нас. <span class="nd-bg-security">Проверката за сигурност във формуляра не можа да завърши.</span><span class="nd-bg-send" hidden>Технически проблем попречи на изпращането.</span> Моля, пишете ни директно в WhatsApp или на hello@banskoconcierge.com, или изпратете формуляра отново по-късно.</p>
+      <script>
+        (function(){
+          if (!/(^|[?&])r=send(&|$)/.test(location.search)) return;
+          ['nd-security'].forEach(function(id){var e=document.getElementById(id); if(e) e.hidden=true;});
+          var s=document.getElementById('nd-send'); if(s) s.hidden=false;
+          document.querySelectorAll('.nd-de-security,.nd-bg-security').forEach(function(e){e.hidden=true;});
+          document.querySelectorAll('.nd-de-send,.nd-bg-send').forEach(function(e){e.hidden=false;});
+        })();
+      </script>
     </div>
   </div>
   <footer class="footer">
