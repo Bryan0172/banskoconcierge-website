@@ -1204,6 +1204,13 @@
       .container { padding: 0 20px; }
       .contact__form { padding: 32px 24px; }
     }
+    /* Mobilcheck 29.11.: Hero-Container darf als Flex-Element nicht breiter als der Bildschirm werden;
+       lange bulgarische Woerter in der Hauptueberschrift umbrechen statt abschneiden. */
+    .hero > .container { min-width: 0; width: 100%; }
+    .hero__content, .hero__title, .hero__subtitle, .hero__eyebrow-text { overflow-wrap: break-word; }
+    @media (max-width: 480px) {
+      .hero__title { font-size: clamp(2rem, 9.5vw, 3.2rem); hyphens: auto; }
+    }
   </style>
 
   <!-- ─── SEO: CANONICAL + TWITTER CARDS ─────────────────────────── -->
