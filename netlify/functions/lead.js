@@ -134,9 +134,16 @@ exports.handler = async (event) => {
 
   const data = parseBody(event);
 
+  // PATCH 29.11.2026 (Folgepatch BG, Andreas ueber dot 10:54): bulgarische Formulare senden
+  // site_lang=bg. Nur dieser feste Wert schaltet auf feste BG-Ziele um; kein freier Parameter
+  // im Redirect. Empfaenger, Turnstile und Spam-Logik bleiben unveraendert.
+  const isBg = data.site_lang === 'bg';
+  const THANKS = isBg ? '/bg/thank-you/' : THANK_YOU;
+  const FALLBACK = isBg ? NOT_DELIVERED + '?lang=bg' : NOT_DELIVERED;
+
   // Honeypot: if the hidden bot-field is filled, silently accept (spam) without emailing.
   if (data['bot-field']) {
-    return { statusCode: 303, headers: { Location: THANK_YOU }, body: '' };
+    return { statusCode: 303, headers: { Location: THANKS }, body: '' };
   }
 
   const formName = data['form-name'] || 'website-form';
@@ -348,19 +355,19 @@ exports.handler = async (event) => {
       // Mail nicht erkennbar, ob nachgefasst werden muss. Wortlaut identisch zu PC (lead.cjs
       // Z. 221). Aendert NICHTS an der Blockade selbst.
       await sendAlarm(token ? 'Turnstile-Verifikation fehlgeschlagen' : 'Turnstile-Token fehlte oder war abgelaufen');
-      return { statusCode: 303, headers: { Location: NOT_DELIVERED }, body: '' };
+      return { statusCode: 303, headers: { Location: FALLBACK }, body: '' };
     }
     if (verdict === 'error') {
       // GO 10.09.2026 (Andreas, A453-PCAI-Muster): technischer Fehler ist hier kein seltener
       // Randfall gewesen, sondern reproduzierbar der Normalfall — deshalb wie 'fail' behandeln.
       await sendAlarm('Turnstile technisch nicht prüfbar — Verifikation ausgefallen');
-      return { statusCode: 303, headers: { Location: NOT_DELIVERED }, body: '' };
+      return { statusCode: 303, headers: { Location: FALLBACK }, body: '' };
     }
   }
 
   // Spam-Filter: still auf Danke-Seite leiten, KEINE Mail (Bot merkt nichts).
   if (isSpam(data)) {
-    return { statusCode: 303, headers: { Location: THANK_YOU }, body: '' };
+    return { statusCode: 303, headers: { Location: THANKS }, body: '' };
   }
 
   // PATCH 17.09.2026 (SEO/GEO, A485-SEO(b), Andreas-Go "A485-SEO: ja"): eigene Zeilenliste nur
@@ -458,7 +465,7 @@ exports.handler = async (event) => {
   // Hinweis und direkten Kontaktwegen; keine personenbezogenen Daten im Redirect (nur r=send).
   // Die Alarmmail oben bleibt unveraendert, damit kein Lead verloren geht.
   if (!delivered) {
-    return { statusCode: 303, headers: { Location: NOT_DELIVERED + '?r=send' }, body: '' };
+    return { statusCode: 303, headers: { Location: FALLBACK + (isBg ? '&' : '?') + 'r=send' }, body: '' };
   }
-  return { statusCode: 303, headers: { Location: THANK_YOU }, body: '' };
+  return { statusCode: 303, headers: { Location: THANKS }, body: '' };
 };
