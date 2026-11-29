@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LSNS9EKQ0P"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});try{if(localStorage.getItem('bc_consent')==='granted'){gtag('consent','update',{'analytics_storage':'granted'});}}catch(e){}gtag('js',new Date());gtag('config','G-LSNS9EKQ0P');</script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[href*="wa.me"]'):null;if(a&&typeof gtag==='function'){gtag('event','whatsapp_click',{link_url:a.getAttribute('href')||'',page_path:location.pathname});}},true);</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Въпросник за инвеститори | Bansko Concierge · Private Markets</title>
+  <meta name="description" content="Опишете ни инвестиционното си задание — бюджет, регион, вид актив и срокове. Подбираме за вас off-market възможности в България и Северна Гърция, преминали технически преглед." />
+  <meta name="robots" content="noindex, follow" />
+  <meta property="og:title" content="Въпросник за инвеститори | Bansko Concierge · Private Markets" />
+  <meta property="og:description" content="Опишете ни инвестиционното си задание — бюджет, регион, вид актив и срокове. Подбираме за вас off-market възможности в България и Северна Гърция, преминали технически преглед." />
+  <meta property="og:url" content="https://banskoconcierge.com/bg/investor-intake/" />
+  <meta property="og:locale" content="bg_BG" />
+  <link rel="canonical" href="https://banskoconcierge.com/bg/investor-intake/" />
+  <link rel="alternate" hreflang="en" href="https://banskoconcierge.com/investor-intake" />
+  <link rel="alternate" hreflang="bg" href="https://banskoconcierge.com/bg/investor-intake/" />
+  <link rel="alternate" hreflang="x-default" href="https://banskoconcierge.com/investor-intake" />
+  <meta name="theme-color" content="#0A0E27" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+    :root { --navy:#0A0E27; --navy-mid:#141830; --gold:#C9A96E; --gold-lt:#E8D5B0; --white:#F8F6F0; --grey:#9A9A9A; }
+    body { font-family:'Inter',sans-serif; background:var(--navy); color:var(--white); line-height:1.6; overflow-x:hidden; }
+    a { color:inherit; text-decoration:none; }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:20px 40px; border-bottom:1px solid rgba(201,169,110,0.15); position:sticky; top:0; background:rgba(10,14,39,0.92); backdrop-filter:blur(10px); z-index:100; }
+    .nav__logo { font-family:'Playfair Display',serif; font-size:1.1rem; color:var(--gold); letter-spacing:0.06em; }
+    .nav__back { font-size:0.8rem; color:var(--grey); letter-spacing:0.1em; text-transform:uppercase; transition:color 0.3s; }
+    .nav__back:hover { color:var(--gold); }
+    .label { font-size:11px; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; display:block; }
+    .hero { padding:80px 40px 12px; max-width:760px; margin:0 auto; text-align:center; }
+    .hero__title { font-family:'Playfair Display',serif; font-size:clamp(1.9rem,4.5vw,3rem); font-weight:600; line-height:1.2; margin-bottom:20px; }
+    .hero__sub { font-size:1.02rem; color:var(--grey); max-width:580px; margin:0 auto; }
+    .form-wrap { max-width:720px; margin:48px auto 0; padding:0 40px; }
+    .fieldset { background:var(--navy-mid); border:1px solid rgba(201,169,110,0.12); border-radius:6px; padding:30px; margin-bottom:24px; }
+    .fieldset__legend { font-family:'Playfair Display',serif; font-size:1.1rem; color:var(--gold); margin-bottom:20px; }
+    .form-grid { display:grid; gap:18px; }
+    .row2 { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    @media (max-width:560px){ .row2 { grid-template-columns:1fr; } }
+    .field label { display:block; font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); margin-bottom:7px; }
+    .field input, .field select, .field textarea { width:100%; background:var(--navy); border:1px solid rgba(201,169,110,0.25); border-radius:4px; color:var(--white); padding:12px 14px; font-family:inherit; font-size:0.92rem; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline:none; border-color:var(--gold); }
+    .btn { display:inline-block; width:100%; padding:16px 32px; border-radius:3px; font-weight:600; font-size:0.88rem; letter-spacing:0.08em; text-transform:uppercase; transition:all 0.3s; cursor:pointer; border:none; font-family:inherit; background:var(--gold); color:var(--navy); }
+    .btn:hover { background:var(--gold-lt); }
+    .form-note { font-size:0.74rem; color:var(--grey); margin-top:14px; text-align:center; }
+    .hp { position:absolute; left:-9999px; }
+    .footer { padding:40px; text-align:center; font-size:0.78rem; color:var(--grey); border-top:1px solid rgba(255,255,255,0.06); margin-top:48px; }
+    .footer a { color:var(--gold); }
+    .disclaimer { max-width:720px; margin:0 auto; padding:24px 40px 0; font-size:0.72rem; color:rgba(154,154,154,0.7); text-align:center; line-height:1.7; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <span class="nav__logo">Bansko Concierge · Private Markets</span>
+    <span><a href="/bg/private-markets/" class="nav__back">← Private Markets</a> &nbsp; <span class="lang-switch"><a href="/investor-intake" hreflang="en" lang="en">EN</a> | <span aria-current="true">БГ</span></span></span>
+  </nav>
+
+  <section class="hero">
+    <span class="label">Въпросник за инвеститори</span>
+    <h1 class="hero__title">Опишете ни заданието си.</h1>
+    <p class="hero__sub">Колкото повече знаем, толкова по-точно подбираме. Квалифицираните запитвания получават подбрани възможности, преминали технически преглед — и, когато е уместно, техническа оценка.</p>
+    <p class="hero__sub" style="margin-top:14px;">Предпочитате да ни пишете поверително? Пишете на <a href="mailto:hello@banskoconcierge.com?subject=%D0%9F%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%82%D0%B2%D0%B0%D0%BD%D0%B5%20%D0%BE%D1%82%20%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%82%D0%BE%D1%80" style="color:#C9A96E;text-decoration:underline;">hello@banskoconcierge.com</a> или ни изпратете съобщение в <a href="https://wa.me/359895762785?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%B5%D0%B9%D1%82%D0%B5%2C%20Bansko%20Concierge%2C%20%D0%B1%D0%B8%D1%85%20%D0%B8%D1%81%D0%BA%D0%B0%D0%BB%20%D0%B4%D0%B0%20%D0%BE%D0%B1%D1%81%D1%8A%D0%B4%D1%8F%20%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%BE%20%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.%0A%0ARef%3A%20BC-W-investor-intake-bg" target="_blank" rel="noopener" style="color:#C9A96E;text-decoration:underline;">WhatsApp</a>. Моля, не изпращайте чрез този формуляр документи за самоличност или доказателства за наличие на средства.</p>
+  </section>
+
+  <div class="form-wrap">
+    <form name="investor-intake" method="POST" action="/.netlify/functions/lead">
+      <input type="hidden" name="form-name" value="investor-intake" />
+      <input type="hidden" name="site_lang" value="bg" />
+      <input type="hidden" name="request_context" id="request_context" value="" />
+      <p class="hp"><label>Не попълвайте това поле: <input name="bot-field" /></label></p>
+
+      <div class="fieldset">
+        <div class="fieldset__legend">За вас</div>
+        <div class="form-grid">
+          <div class="row2">
+            <div class="field"><label for="f-name">Име</label><input id="f-name" type="text" name="name" required /></div>
+            <div class="field"><label for="f-email">Имейл</label><input id="f-email" type="email" name="email" required /></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" type="tel" name="phone" /></div>
+            <div class="field"><label for="f-language">Предпочитан език</label>
+              <select id="f-language" name="language"><option value="English">Английски</option><option value="Deutsch">Немски</option><option value="Български">Български</option><option value="Français">Френски</option><option value="Русский">Руски</option></select>
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="f-country">Държава на пребиваване</label><input id="f-country" type="text" name="country" /></div>
+            <div class="field"><label for="f-role">Вашата роля</label>
+              <select id="f-role" name="role"><option value="" selected>— моля, изберете —</option><option value="Buyer / private investor">Купувач / частен инвеститор</option><option value="Seller of a prime asset">Продавач на първокласен актив</option><option value="Co-broker / partner">Ко-брокер / партньор</option><option value="Family office / adviser">Фамилен офис / съветник</option></select>
+            </div>
+          </div>
+          <div class="field"><label for="f-referral_source">Откъде научихте за нас?</label>
+            <select id="f-referral_source" name="referral_source"><option value="">— моля, изберете —</option><option value="Google / search">Google / търсачка</option><option value="ChatGPT / AI assistant">ChatGPT / AI асистент</option><option value="Facebook">Facebook</option><option value="Instagram">Instagram</option><option value="LinkedIn">LinkedIn</option><option value="TikTok">TikTok</option><option value="Referral / word of mouth">Препоръка / от познати</option><option value="A partner broker">Партньорски брокер</option><option value="Other">Друго</option></select>
+          </div>
+        </div>
+      </div>
+
+      <div class="fieldset">
+        <div class="fieldset__legend">Какво търсите</div>
+        <div class="form-grid">
+          <div class="row2">
+            <div class="field"><label for="f-budget">Бюджет</label>
+              <select id="f-budget" name="budget"><option value="" selected>— моля, изберете —</option><option value="Under €300k">Под 300 хил. €</option><option value="€300k–600k">300–600 хил. €</option><option value="€600k–1M">600 хил. – 1 млн. €</option><option value="€1M–3M">1–3 млн. €</option><option value="€3M+">Над 3 млн. €</option></select>
+            </div>
+            <div class="field"><label for="f-funding">Финансиране</label>
+              <select id="f-funding" name="funding"><option value="" selected>— моля, изберете —</option><option value="All equity">Изцяло собствени средства</option><option value="Financing needed">Необходимо е финансиране</option><option value="Undecided">Още не е решено</option></select>
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="f-region">Целеви регион(и)</label>
+              <select id="f-region" name="region"><option value="" selected>— моля, изберете —</option><option value="Bansko">Банско</option><option value="Razlog">Разлог</option><option value="Sofia">София</option><option value="Bulgaria — wider">България — в по-широк план</option><option value="Northern Greece">Северна Гърция</option><option value="Selected Balkan markets (partner-led)">Избрани балкански пазари (чрез партньори)</option><option value="Open">Без предпочитание</option></select>
+            </div>
+            <div class="field"><label for="f-asset_type">Вид актив</label>
+              <select id="f-asset_type" name="asset_type"><option value="" selected>— моля, изберете —</option><option value="Apartment">Апартамент</option><option value="Villa">Вила</option><option value="Land / development">Земя / проект за застрояване</option><option value="Hotel / boutique">Хотел / бутиков хотел</option><option value="Renovation object">Имот за ремонт</option><option value="Open">Без предпочитание</option></select>
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="f-use">Предназначение</label>
+              <select id="f-use" name="use"><option value="" selected>— моля, изберете —</option><option value="Investment">Инвестиция</option><option value="Own use">Собствено ползване</option><option value="Mixed">Смесено</option></select>
+            </div>
+            <div class="field"><label for="f-risk">Рисков профил</label>
+              <select id="f-risk" name="risk"><option value="" selected>— моля, изберете —</option><option value="Conservative">Консервативен</option><option value="Balanced">Балансиран</option><option value="Opportunistic">Опортюнистичен</option></select>
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="f-timeline">Срокове</label>
+              <select id="f-timeline" name="timeline"><option value="" selected>— моля, изберете —</option><option value="Now">Веднага</option><option value="3–6 months">3–6 месеца</option><option value="6–12 months">6–12 месеца</option><option value="Over 12 months">Над 12 месеца</option></select>
+            </div>
+            <div class="field"><label for="f-dd_need">Нужна ли ви е техническа комплексна проверка?</label>
+              <select id="f-dd_need" name="dd_need"><option value="" selected>— моля, изберете —</option><option value="Yes — Buyer Check / report">Да — Buyer Check / доклад</option><option value="Maybe">Може би</option><option value="No">Не</option></select>
+            </div>
+          </div>
+          <div class="field"><label for="f-operator">Нужда от управление / оператор</label>
+            <select id="f-operator" name="operator"><option value="" selected>— моля, изберете —</option><option value="I will manage it myself">Ще управлявам имота самостоятелно</option><option value="I need management / rental operation">Нуждая се от управление / отдаване под наем</option><option value="Not sure yet">Все още не е ясно</option></select>
+          </div>
+        </div>
+      </div>
+
+      <div class="fieldset">
+        <div class="fieldset__legend">Друго</div>
+        <div class="field"><label for="f-message">Съобщение (по избор)</label><textarea id="f-message" name="message" rows="4" placeholder="Целева доходност, конкретни изисквания или имот, който вече имате предвид…"></textarea></div>
+      </div>
+
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAADtt3czGBcYEI0zB" data-theme="light" data-language="bg" style="margin-bottom:12px;"></div>
+      <button type="submit" class="btn">Изпратете заданието си</button>
+      <p class="form-note">Ще получите лично отговор. Поверителните подробности за възможностите се разкриват само след кратка квалификация.</p>
+      <p class="form-note">Предпочитате да не използвате формуляра? Пишете ни поверително: <a href="mailto:hello@banskoconcierge.com?subject=%D0%9F%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%82%D0%B2%D0%B0%D0%BD%D0%B5%20%D0%BE%D1%82%20%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%82%D0%BE%D1%80">hello@banskoconcierge.com</a> · <a href="https://wa.me/359895762785?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%B5%D0%B9%D1%82%D0%B5%2C%20Bansko%20Concierge%2C%20%D0%B1%D0%B8%D1%85%20%D0%B8%D1%81%D0%BA%D0%B0%D0%BB%20%D0%B4%D0%B0%20%D0%BE%D0%B1%D1%81%D1%8A%D0%B4%D1%8F%20%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%BE%20%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.%0A%0ARef%3A%20BC-W-investor-intake-bg" target="_blank" rel="noopener">WhatsApp</a></p>
+    </form>
+  </div>
+
+  <p class="disclaimer">
+    Данните ви се използват единствено за отговор на запитването ви и се обработват в съответствие с Общия регламент относно защитата на данните (GDPR). Анализите с помощта на изкуствен интелект са инструменти за подпомагане на решенията, а не правна, данъчна, финансова или инвестиционна консултация. Не вземаме автоматизирани окончателни решения; всяка препоръка се преглежда от квалифициран специалист.
+  </p>
+
+  <footer class="footer">
+<div class="bc-briefing-hinweis" style="text-align:center;font-size:14px;line-height:1.5;padding:12px 16px 14px;margin:0 0 16px;border-bottom:1px solid rgba(201,169,110,.35)"><a href="/briefing/?lang=en&amp;utm_source=website&amp;utm_medium=footer&amp;utm_campaign=briefing" hreflang="en" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Месечен обзор на пазара в България – абонирайте се (на английски)</a></div>
+    <p>Съдействие на място в София, Варна, Бургас, Велико Търново, Пловдив и Банско.</p>
+
+    © 2026 Bansko Concierge · Private Markets ·
+    <a href="/due-diligence" hreflang="en">Due Diligence (на английски)</a>
+  <div class="bc-legal-links" style="flex:0 0 100%;width:100%;box-sizing:border-box;text-align:center;font-size:.78rem;padding:12px 16px 6px;opacity:.8"><a href="/privacy" hreflang="en" style="color:inherit;text-decoration:underline">Политика за поверителност (на английски)</a> &middot; <a href="/imprint" hreflang="en" style="color:inherit;text-decoration:underline">Правна информация (на английски)</a></div></footer>
+  <script>
+    // EIL 19.10.2026 (SEO/GEO): Einstieg ueber /due-diligence "Order a Buyer Check" kommt mit
+    // ?interest=buyer-check. Dann NUR das Interesse vorwaehlen und die Anfrage kennzeichnen;
+    // Budget/Finanzierung/Zeitrahmen bleiben neutral ("please choose"), nichts wird unterstellt.
+    // Formular-Absendung setzt ein Einmal-Flag fuer die Danke-Seite (generate_lead nur nach echter Absendung).
+    (function(){
+      var form=document.querySelector('form[name="investor-intake"]');
+      if(!form)return;
+      var q=null; try{q=new URLSearchParams(location.search).get('interest');}catch(e){}
+      if(q==='buyer-check'){
+        var ctx=document.getElementById('request_context'); if(ctx)ctx.value='Buyer Check (via /due-diligence)';
+        var dd=form.querySelector('select[name="dd_need"]'); if(dd)dd.value='Yes — Buyer Check / report';
+      }
+      form.addEventListener('submit',function(){
+        try{sessionStorage.setItem('bc_lead_pending',JSON.stringify({f:'investor-intake',t:Date.now()}));}catch(e){}
+      });
+    })();
+  </script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<!-- GDPR Cookie-Consent banner (Consent Mode v2) -->
+<style>
+  #bc-consent{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#0A0E27;color:#E8D5B0;font-family:'Inter',system-ui,sans-serif;padding:16px;box-shadow:0 -4px 24px rgba(0,0,0,.4);display:none;border-top:1px solid rgba(201,169,110,.25)}
+  #bc-consent.bc-show{display:block}
+  #bc-consent .bc-in{max-width:1080px;margin:0 auto;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  #bc-consent p{margin:0;font-size:13.5px;line-height:1.55;flex:1 1 340px;color:#cbb890}
+  #bc-consent a{color:#C9A96E;text-decoration:underline}
+  #bc-consent .bc-btns{display:flex;gap:10px;flex:0 0 auto}
+  #bc-consent button{border:0;border-radius:8px;padding:10px 20px;font-size:13.5px;font-weight:600;cursor:pointer;font-family:inherit}
+  #bc-consent .bc-ok{background:#C9A96E;color:#0A0E27}
+  #bc-consent .bc-ok:hover{background:#E8D5B0}
+  #bc-consent .bc-no{background:transparent;color:#cbb890;border:1px solid rgba(201,169,110,.4)}
+  #bc-consent .bc-no:hover{border-color:#C9A96E}
+</style>
+<div id="bc-consent" role="dialog" aria-live="polite" aria-label="Съгласие за бисквитки">
+  <div class="bc-in">
+    <p>Използваме бисквитки за анонимна статистика (Google Analytics), за да подобряваме уебсайта си — само с вашето съгласие. Основните функции не са засегнати. Повече в нашата <a href="/privacy" hreflang="en">Политика за поверителност (на английски)</a>.</p>
+    <div class="bc-btns">
+      <button class="bc-no" id="bc-no" type="button">Отказвам</button>
+      <button class="bc-ok" id="bc-ok" type="button">Приемам</button>
+    </div>
+  </div>
+</div>
+<script>
+  (function(){
+    function gtag(){window.dataLayer=window.dataLayer||[];window.dataLayer.push(arguments);}
+    var el=document.getElementById('bc-consent');
+    if(!el)return;
+    var stored=null; try{stored=localStorage.getItem('bc_consent');}catch(e){}
+    if(!stored){el.classList.add('bc-show');}
+    function choose(v){
+      try{localStorage.setItem('bc_consent',v);}catch(e){}
+      gtag('consent','update',{'analytics_storage': v==='granted'?'granted':'denied'});
+      el.classList.remove('bc-show');
+    }
+    var ok=document.getElementById('bc-ok'), no=document.getElementById('bc-no');
+    if(ok)ok.addEventListener('click',function(){choose('granted');});
+    if(no)no.addEventListener('click',function(){choose('decline');});
+  })();
+</script>
+</body>
+</html>
