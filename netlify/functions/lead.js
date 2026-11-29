@@ -451,6 +451,14 @@ exports.handler = async (event) => {
     }
   }
 
-  // Always send the visitor to the thank-you page (never lose them on a mail error).
+  // PATCH 29.11.2026 (dot-QA Formular-Gate, Andreas: "dass auch die Formulare alle funktionieren"):
+  // bisher landete der Besucher auch bei einem echten Zustellfehler auf der Danke-Seite (Erfolg
+  // angezeigt, generate_lead gefeuert, Lead nur in der Alarmmail). Jetzt: Danke-Seite NUR bei
+  // tatsaechlicher Zustellung. Bei Nichtzustellung die vorhandene Ausweichseite mit neutralem
+  // Hinweis und direkten Kontaktwegen; keine personenbezogenen Daten im Redirect (nur r=send).
+  // Die Alarmmail oben bleibt unveraendert, damit kein Lead verloren geht.
+  if (!delivered) {
+    return { statusCode: 303, headers: { Location: NOT_DELIVERED + '?r=send' }, body: '' };
+  }
   return { statusCode: 303, headers: { Location: THANK_YOU }, body: '' };
 };
