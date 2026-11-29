@@ -57,10 +57,25 @@
       <p>Преглеждаме лично всяко запитване. Ще получите лично отговор – обикновено в рамките на един работен ден. За спешни въпроси се свържете с нас в WhatsApp.</p>
       <div class="cta-wrap">
         <a href="https://wa.me/359895762785" class="btn btn--gold">WhatsApp +359 895 762 785</a>
-        <a href="/bg/private-markets/" class="btn">Обратно към Private Markets</a>
+        <a href="/bg/" class="btn" id="ty-back">Към началната страница</a>
       </div>
     </div>
   </div>
+  <script>
+    // Folgepatch 29.11. (dot-Abnahme Punkt 3): Rueckweg nach Herkunft, nur feste interne Ziele.
+    // Investor-Formular -> Private Markets, Kontaktformular der BG-Startseite -> Gaesteleistungen,
+    // sonst neutrale Startseite.
+    (function(){
+      var r = document.referrer || '', b = document.getElementById('ty-back');
+      if (!b || r.indexOf(location.origin + '/') !== 0) return;
+      var p = r.slice(location.origin.length);
+      if (p.indexOf('/bg/investor-intake') === 0 || p.indexOf('/bg/private-markets') === 0 || p.indexOf('/bg/investor-support') === 0) {
+        b.href = '/bg/private-markets/'; b.textContent = 'Обратно към Private Markets';
+      } else if (p === '/bg/' || p.indexOf('/bg/#') === 0 || p.indexOf('/bg/?') === 0) {
+        b.href = '/bg/#guest-services'; b.textContent = 'Обратно към услугите за гости';
+      }
+    })();
+  </script>
   <script>
     // Report-Gate: kommt der Besucher vom Balkan-Report-Formular, direkten Download zeigen
     // statt nur "wir melden uns" — sofortiger Wert für den Lead, kein Warten auf Mail.
