@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <!-- Google Analytics (GA4) -->
@@ -376,7 +376,7 @@
       const grad = post.gradient || GRADIENTS[index % GRADIENTS.length];
       const emoji = post.emoji || '✦';
       if (isFeatured) {
-        return `<a href="/blog/${post.slug}.html" class="blog-card blog-card--featured" style="text-decoration:none;">
+        return `<a data-slug="${post.slug}" class="blog-card blog-card--featured" style="text-decoration:none;">
           <div class="blog-card__img-placeholder" style="background:${grad};">${emoji}</div>
           <div class="blog-card__body">
             <span class="blog-card__cat">${post.category} · Featured</span>
@@ -388,7 +388,7 @@
             </div>
           </div></a>`;
       }
-      return `<a href="/blog/${post.slug}.html" class="blog-card" style="text-decoration:none;">
+      return `<a data-slug="${post.slug}" class="blog-card" style="text-decoration:none;">
         <div class="blog-card__img-placeholder" style="background:${grad};">${emoji}</div>
         <div class="blog-card__body">
           <span class="blog-card__cat">${post.category}</span>
@@ -415,6 +415,8 @@
           html += buildCard(post, i, i === 0);
         });
         grid.innerHTML = html;
+        // Links erst im DOM setzen: kein Platzhalter-href im Quelltext (SEO 30.11.), Pretty-URL ohne .html
+        grid.querySelectorAll('a[data-slug]').forEach(a => { a.setAttribute('href', '/blog/' + encodeURIComponent(a.dataset.slug)); });
         // Update grid class based on count
         if (posts.length >= 2) {
           grid.classList.add('blog-grid--featured');
