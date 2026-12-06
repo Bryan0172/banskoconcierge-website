@@ -1437,7 +1437,7 @@
           </svg>
         </a>
         <ul class="nav__links">
-          <li><a href="#guest-services">Гост услуги</a></li>
+          <li><a href="#guest-services">Услуги за гости</a></li>
           <li><a href="/bg/private-markets/">Private Markets</a></li>
           <li><a href="#how-we-work">Как работим</a></li>
           <li><a href="#about">За нас</a></li>
@@ -1459,7 +1459,7 @@
   <!-- Mobile Menu -->
   <div class="nav__mobile" id="mobileMenu">
     <button class="nav__mobile-close" id="mobileClose" aria-label="Затваряне на менюто">✕</button>
-    <a href="#guest-services" onclick="closeMobileMenu()">Гост услуги</a>
+    <a href="#guest-services" onclick="closeMobileMenu()">Услуги за гости</a>
     <a href="/bg/private-markets/" onclick="closeMobileMenu()">Private Markets</a>
     <a href="#how-we-work" onclick="closeMobileMenu()">Как работим</a>
     <a href="#about" onclick="closeMobileMenu()">За нас</a>
@@ -1544,13 +1544,22 @@
   <section class="section section--dark" id="guest-services" style="background:#0a0e14; padding:72px 0;">
     <div class="container">
       <div style="text-align:center; max-width:680px; margin:0 auto;">
-        <span class="label">Гост услуги · София · Варна · Бургас · Велико Търново · Пловдив · Банско</span>
+        <span class="label">Услуги за гости · София · Варна · Бургас · Велико Търново · Пловдив · Банско</span>
         <h2 class="heading-lg" style="margin:16px 0 12px;">Престоят ви в България,<br />организиран лично.</h2>
         <div class="divider"></div>
         <p style="color:rgba(248,246,240,0.7); font-size:1rem; line-height:1.75; margin:0 0 24px;">
           Където и да отседнете в България – в градски апартамент, във вила на брега или в планинско шале: един местен контакт урежда подробностите преди пристигането ви – от частен готвач и маса в ресторант до летищния трансфер, както и помощ при планирането на ските дни, където и да сте в българските планини.
         </p>
-        <nav aria-label="Гост услуги" class="guest-chips" style="display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:0 0 30px;">
+        <div id="winter-concierge" style="border-top:1px solid rgba(201,169,110,.3); padding:22px 0 18px; margin:4px 0 12px; scroll-margin-top:100px;">
+          <h3 style="color:#f8f6f0; margin:0 0 10px; font-size:clamp(1.3rem,3vw,1.8rem);">Вече сте резервирали шале? Ние ще се погрижим за останалото.</h3>
+          <p style="color:rgba(248,246,240,.78); margin:0 0 16px; line-height:1.55;">Частен трансфер от летището, съдействие за приоритетен достъп до кабинковия лифт в Банско и частен готвач на мястото, където сте отседнали. Един местен контакт за всичко. Потвърждаваме наличността и какво е включено, преди да резервирате.</p>
+          <nav aria-label="Зимни услуги в Банско" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr)); gap:10px;">
+            <a href="/bg/private-mobility/" style="display:flex; align-items:center; justify-content:center; min-height:48px; padding:10px 12px; border:1px solid rgba(201,169,110,.62); border-radius:4px; color:#f8f6f0; text-decoration:underline; text-underline-offset:3px;">Частен летищен трансфер</a>
+            <a href="/bg/ski-services/" style="display:flex; align-items:center; justify-content:center; min-height:48px; padding:10px 12px; border:1px solid rgba(201,169,110,.62); border-radius:4px; color:#f8f6f0; text-decoration:underline; text-underline-offset:3px;">Fast-Track за лифта в Банско</a>
+            <a href="/bg/private-dining/" style="display:flex; align-items:center; justify-content:center; min-height:48px; padding:10px 12px; border:1px solid rgba(201,169,110,.62); border-radius:4px; color:#f8f6f0; text-decoration:underline; text-underline-offset:3px;">Частен готвач там, където сте отседнали</a>
+          </nav>
+        </div>
+        <nav aria-label="Услуги за гости" class="guest-chips" style="display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:0 0 30px;">
           <a href="/bg/private-dining/" style="border:1px solid rgba(196,160,40,0.45); border-radius:999px; padding:9px 16px; font-size:0.82rem; color:#f8f6f0; text-decoration:none;">Частен готвач и вечери във вилата</a>
           <a href="/bg/private-mobility/" style="border:1px solid rgba(196,160,40,0.45); border-radius:999px; padding:9px 16px; font-size:0.82rem; color:#f8f6f0; text-decoration:none;">Летищни трансфери и частни шофьори</a>
           <a href="#restaurants" style="border:1px solid rgba(196,160,40,0.45); border-radius:999px; padding:9px 16px; font-size:0.82rem; color:#f8f6f0; text-decoration:none;">Резервации в ресторанти</a>
