@@ -350,10 +350,18 @@
   status = 301
   force = true
 
+# Content-Merge (09.12.2026, GSC Stufe 2): Bansko-2026-Artikel als eigenes
+# Kapitel in den Western-Europe-Leitfaden uebernommen. Vorher 200-Rewrite auf die .html.
 [[redirects]]
   from = "/blog/buying-property-bansko-2026"
-  to = "/blog/buying-property-bansko-2026.html"
-  status = 200
+  to = "/blog/buying-property-bulgaria-western-europe"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/buying-property-bansko-2026.html"
+  to = "/blog/buying-property-bulgaria-western-europe"
+  status = 301
   force = true
 
 # ── Interne Dateien aus dem oeffentlich ausgelieferten Wurzelbaum sperren ──────

@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://banskoconcierge.com/</loc>
-    <lastmod>2026-04-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://banskoconcierge.com/"/>
@@ -14,7 +14,7 @@
 
   <url>
     <loc>https://banskoconcierge.com/blog</loc>
-    <lastmod>2026-04-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -28,7 +28,7 @@
 
   <url>
     <loc>https://banskoconcierge.com/serbia</loc>
-    <lastmod>2026-04-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -42,7 +42,7 @@
 
   <url>
     <loc>https://banskoconcierge.com/croatia</loc>
-    <lastmod>2026-04-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -56,14 +56,14 @@
 
   <url>
     <loc>https://banskoconcierge.com/montenegro</loc>
-    <lastmod>2026-04-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://banskoconcierge.com/north-macedonia</loc>
-    <lastmod>2026-04-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -77,7 +77,7 @@
 
   <url>
     <loc>https://banskoconcierge.com/property-risk-check-bulgaria</loc>
-    <lastmod>2026-05-11</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -115,7 +115,7 @@
 
   <url>
     <loc>https://banskoconcierge.com/relocation-bulgaria-orientation-hebrew</loc>
-    <lastmod>2026-08-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -194,7 +194,7 @@
 
   <url>
     <loc>https://banskoconcierge.com/ru/intermediaries/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://banskoconcierge.com/de/vermittler/"/>
@@ -325,26 +325,20 @@
   </url>
   <url>
     <loc>https://banskoconcierge.com/due-diligence</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://banskoconcierge.com/blog/buying-property-bansko-2026</loc>
-    <lastmod>2026-06-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://banskoconcierge.com/blog/buying-property-bulgaria-israel</loc>
-    <lastmod>2026-06-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://banskoconcierge.com/blog/buying-property-bulgaria-western-europe</loc>
-    <lastmod>2026-06-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
